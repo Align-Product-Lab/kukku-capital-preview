@@ -1,0 +1,50 @@
+3:"$Sreact.fragment"
+4:"/kukku-capital-preview/site/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/kukku-capital-preview/site/_next/static/chunks/3fxosndatgdop.js"
+c:"/kukku-capital-preview/site/_next/static/chunks/11l87hg7tw9ps.js"
+d:I[22016,["$4","$b","$c"],""]
+25:"ViewportBoundary"
+26:I[97367,["$4"],"$25"]
+27:"MetadataBoundary"
+28:I[97367,["$4"],"$27"]
+29:"$Sreact.suspense"
+2a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","section",null,{"className":"section wrap","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://kukkucapital.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Terms of use\",\"item\":\"https://kukkucapital.com/terms\"}]}"}}],["$","div",null,{"className":"head","style":{"marginBottom":44},"children":[["$","h1",null,{"className":"h1","style":{"fontSize":"clamp(38px, 4.8vw, 72px)"},"children":"The house rules."}],["$","p",null,{"className":"lead","children":"By using this website you agree to the following. If you do not agree, please do not use it."}]]}],["$","div",null,{"className":"prose legal","children":[["$","p","0",{"children":[["$","$3","0",{"children":["Last updated: 25 November 2026. "]}],["$","span","1",{"className":"pending","title":"To be filled in or confirmed","children":["$","$3","0",{"children":["[Draft for review by KCPL’s compliance officer and legal counsel before launch]"]}]}]]}],["$","$3","1",{"children":["\n"]}],["$","h2","2",{"children":["$","$3","0",{"children":"About us"}]}],["$","$3","3",{"children":["\n"]}],["$","p","4",{"children":[["$","$3","0",{"children":["This website is run by Kukku Capital Pvt. Ltd., CIN "]}],["$","span","1",{"className":"pending","title":"To be filled in or confirmed","children":["$","$3","0",{"children":["[CIN]"]}]}],["$","$3","2",{"children":[", registered office at G 2, Gajraj Appt., C-68, Sarojini Marg, C Scheme, Jaipur 302001, Rajasthan, India."]}]]}],["$","$3","5",{"children":["\n"]}],["$","h2","6",{"children":["$","$3","0",{"children":"What the site is for"}]}],["$","$3","7",{"children":["\n"]}],["$","p","8",{"children":[["$","$3","0",{"children":["General information about the firm and general education about investing. It is not a transaction platform. Please read these terms together with our "]}],["$","$Ld","1",{"href":"/disclaimer","children":["$","$3","0",{"children":"disclaimer"}]}],["$","$3","2",{"children":[", "]}],["$","$Ld","3",{"href":"/disclosures","children":["$","$3","0",{"children":"disclosures"}]}],["$","$3","4",{"children":[" and "]}],["$","$Ld","5",{"href":"/privacy","children":["$","$3","0",{"children":"privacy notice"}]}],["$","$3","6",{"children":["."]}]]}],["$","$3","9",{"children":["\n"]}],["$","h2","10",{"children":["$","$3","0",{"children":"Using the site"}]}],["$","$3","11",{"children":["\n"]}],["$","ul","12",{"children":[["$","$3","0",{"children":["\n"]}],["$","li","1",{"children":["$","$3","0",{"children":["You may read, share links to and quote short extracts from our notes with credit."]}]}],["$","$3","2",{"children":["\n"]}],["$","li","3",{"children":["$","$3","0",{"children":["You may not copy the site wholesale, scrape it, or use our name, logo or illustrations as if they were your own."]}]}],["$","$3","4",{"children":["\n"]}],["$","li","5",{"children":["$","$3","0",{"children":["You may not try to break, overload or gain unauthorised access to the site, or use it for anything unlawful."]}]}],["$","$3","6",{"children":["\n"]}],["$","li","7",{"children":["$","$3","0",{"children":["Details you submit must be your own and accurate."]}]}],["$","$3","8",{"children":["\n"]}]]}],["$","$3","13",{"children":["\n"]}],["$","h2","14",{"children":["$","$3","0",{"children":"Intellectual property"}]}],["$","$3","15",{"children":["\n"]}],["$","p","16",{"children":["$","$3","0",{"children":["The text, illustrations, frameworks, design and code on this site belong to Kukku Capital Pvt. Ltd. or its licensors. The Kukku Capital name and logo are our marks."]}]}],["$","$3","17",{"children":["\n"]}],["$","h2","18",{"children":["$","$3","0",{"children":"Tools"}]}],["$","$3","19",{"children":["\n"]}],["$","p","20",{"children":["$","$3","0",{"children":["The self-check and calculators are provided for education. Their output depends on what you enter and on stated assumptions. They are not advice and should not be the basis of an investment decision."]}]}],"$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22"]}]]}],null,"$L23"]}],"p":"$@24","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"legal","t":"d","k":"terms","s":["api","brand-book","contact","design-system","how-we-think","login","portfolio-review","portfolio-self-check","research","research-and-tools","team","what-we-do","who-we-serve"]},"h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":262144,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$29",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Terms of use | Kukku Capital"}],["$","meta","1",{"name":"description","content":"The terms for using the Kukku Capital website, its tools and its articles."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://kukkucapital.com/terms/"}],["$","meta","4",{"name":"format-detection","content":"telephone=no"}],["$","meta","5",{"property":"og:title","content":"Terms of use | Kukku Capital"}],["$","meta","6",{"property":"og:description","content":"The terms for using the Kukku Capital website, its tools and its articles."}],["$","meta","7",{"property":"og:url","content":"https://kukkucapital.com/terms/"}],["$","meta","8",{"property":"og:site_name","content":"Kukku Capital"}],["$","meta","9",{"property":"og:locale","content":"en_IN"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Terms of use | Kukku Capital"}],["$","meta","13",{"name":"twitter:description","content":"The terms for using the Kukku Capital website, its tools and its articles."}],["$","link","14",{"rel":"icon","href":"/kukku-capital-preview/site/icon.svg?icon.114y53jmg86_o.svg","sizes":"any","type":"image/svg+xml"}],["$","link","15",{"rel":"apple-touch-icon","href":"/kukku-capital-preview/site/apple-icon.png?apple-icon.3n_biyt6-4xaf.png","sizes":"180x180","type":"image/png"}],["$","$L2a","16",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@2b","v":null,"s":"$9"}},"u":"$@2c","b":"2lWEOpwMjEnxzQrnkkrLb"}
+2d:I[97367,["$4"],"OutletBoundary"]
+e:["$","$3","21",{"children":["\n"]}]
+f:["$","h2","22",{"children":["$","$3","0",{"children":"Links"}]}]
+10:["$","$3","23",{"children":["\n"]}]
+11:["$","p","24",{"children":["$","$3","0",{"children":["We link to regulators, publishers and other third parties for convenience. We are not responsible for what is on their sites."]}]}]
+12:["$","$3","25",{"children":["\n"]}]
+13:["$","h2","26",{"children":["$","$3","0",{"children":"Liability"}]}]
+14:["$","$3","27",{"children":["\n"]}]
+15:["$","p","28",{"children":["$","$3","0",{"children":["The site is provided as it is. To the extent the law allows, we are not liable for any loss arising from use of, or reliance on, the site or anything on it. Nothing in these terms limits a liability that cannot lawfully be limited."]}]}]
+16:["$","$3","29",{"children":["\n"]}]
+17:["$","h2","30",{"children":["$","$3","0",{"children":"Changes"}]}]
+18:["$","$3","31",{"children":["\n"]}]
+19:["$","p","32",{"children":["$","$3","0",{"children":["We may update the site and these terms. The date at the top shows the latest version."]}]}]
+1a:["$","$3","33",{"children":["\n"]}]
+1b:["$","h2","34",{"children":["$","$3","0",{"children":"Law and courts"}]}]
+1c:["$","$3","35",{"children":["\n"]}]
+1d:["$","p","36",{"children":[["$","$3","0",{"children":["These terms are governed by the laws of India. The courts at Jaipur, Rajasthan have exclusive jurisdiction. "]}],["$","span","1",{"className":"pending","title":"To be filled in or confirmed","children":["$","$3","0",{"children":["[Counsel to confirm jurisdiction clause]"]}]}]]}]
+1e:["$","$3","37",{"children":["\n"]}]
+1f:["$","h2","38",{"children":["$","$3","0",{"children":"Contact"}]}]
+20:["$","$3","39",{"children":["\n"]}]
+21:["$","p","40",{"children":["$","$3","0",{"children":["WhatsApp +91-9314873810 · info@kcplindia.com"]}]}]
+22:["$","$3","41",{"children":["\n"]}]
+23:["$","$L2d",null,{"children":["$","$29",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
+2c:true
+9:300
+2e:null
+9:C
+7:"$undefined"
+2b:"$undefined"
+24:"$undefined"

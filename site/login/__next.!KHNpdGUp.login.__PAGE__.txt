@@ -1,0 +1,31 @@
+3:"$Sreact.fragment"
+4:"/kukku-capital-preview/site/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/kukku-capital-preview/site/_next/static/chunks/3fxosndatgdop.js"
+c:"/kukku-capital-preview/site/_next/static/chunks/11l87hg7tw9ps.js"
+d:"/kukku-capital-preview/site/_next/static/chunks/2we4ucwfuz76r.js"
+e:I[90761,["$4","$b","$c","$d"],"LoginForm"]
+f:I[32598,["$4","$b","$c","$d"],"OpenChat"]
+10:I[22016,["$4","$b","$c","$d"],""]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","section",null,{"className":"section wrap","children":["$","div",null,{"className":"split","children":[["$","div",null,{"children":[["$","h1",null,{"className":"h1","children":["Welcome ",["$","span",null,{"className":"accent","children":"back."}]]}],["$","p",null,{"className":"lead","style":{"margin":"20px 0 32px"},"children":"Enter your client ID to see your plan, holdings, reviews and documents."}],["$","div",null,{"style":{"maxWidth":460},"children":[["$","$Le",null,{}],["$","p",null,{"className":"fine","style":{"marginTop":24},"children":"Kukku Capital will never ask for your password, OTP or PIN by phone, email or WhatsApp. Sign in only on pages you reached from this website."}]]}]]}],["$","div",null,{"className":"card big peach stack","children":[["$","h2",null,{"className":"h2 card-h","children":"Have a question instead?"}],["$","p",null,{"className":"lead ink","children":"Write to us and an expert will get back to you within working hours. Or pick a time to talk."}],["$","p",null,{"style":{"display":"flex","flexWrap":"wrap","gap":28,"paddingTop":12},"children":[["$","$Lf",null,{"children":"Send us a message"}],["$","$L10",null,{"href":"/contact","className":"link","children":["Book a call",["$","span",null,{"aria-hidden":"true","children":"→"}]]}]]}]]}]]}]}],[["$","script","script-0",{"src":"/kukku-capital-preview/site/_next/static/chunks/2we4ucwfuz76r.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+2:[["children",{"s":"login","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Portfolio login | Kukku Capital"}],["$","meta","1",{"name":"description","content":"Sign in with your client ID to see your plan, holdings, reviews and documents."}],["$","meta","2",{"name":"robots","content":"noindex, follow"}],["$","link","3",{"rel":"canonical","href":"https://kukkucapital.com/login/"}],["$","meta","4",{"name":"format-detection","content":"telephone=no"}],["$","meta","5",{"property":"og:title","content":"Portfolio login | Kukku Capital"}],["$","meta","6",{"property":"og:description","content":"Sign in with your client ID to see your plan, holdings, reviews and documents."}],["$","meta","7",{"property":"og:url","content":"https://kukkucapital.com/login/"}],["$","meta","8",{"property":"og:site_name","content":"Kukku Capital"}],["$","meta","9",{"property":"og:locale","content":"en_IN"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Portfolio login | Kukku Capital"}],["$","meta","13",{"name":"twitter:description","content":"Sign in with your client ID to see your plan, holdings, reviews and documents."}],["$","link","14",{"rel":"icon","href":"/kukku-capital-preview/site/icon.svg?icon.114y53jmg86_o.svg","sizes":"any","type":"image/svg+xml"}],["$","link","15",{"rel":"apple-touch-icon","href":"/kukku-capital-preview/site/apple-icon.png?apple-icon.3n_biyt6-4xaf.png","sizes":"180x180","type":"image/png"}],["$","$L19","16",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"u":"$@1b","b":"2lWEOpwMjEnxzQrnkkrLb"}
+13:null
+1b:true
+9:300
+9:C
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"

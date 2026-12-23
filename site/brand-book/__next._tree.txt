@@ -1,0 +1,13 @@
+:HL["/kukku-capital-preview/site/_next/static/chunks/0lxroh5zfs2c3.css","style"]
+:HL["/kukku-capital-preview/site/_next/static/chunks/17dfgsf-6tnam.css","style"]
+:HL["/kukku-capital-preview/site/_next/static/media/geist-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kukku-capital-preview/site/_next/static/media/stack_sans_headline-s.p.3am3si-m9n3u7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kukku-capital-preview/site/brand/stationery/business-card-front.svg","image"]
+:HL["/kukku-capital-preview/site/brand/stationery/business-card-back.svg","image"]
+:HL["/kukku-capital-preview/site/brand/stationery/envelope.svg","image"]
+:HL["/kukku-capital-preview/site/brand/stationery/letterhead.svg","image"]
+:HL["/kukku-capital-preview/site/brand/illustration/parts.svg","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"brand-book","h":64,"c":"$Q3"}]]
+1:[["children",{"s":"(brand)","c":"$Q2"}]]
+0:{"b":"2lWEOpwMjEnxzQrnkkrLb","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Kukku Capital website and brand: preview</title>
+<link rel="icon" href="site/brand/logo/symbol-colour.svg">
+<style>
+@font-face{font-family:Geist;src:url(fonts/geist.woff2) format("woff2");font-weight:100 900}@font-face{font-family:Headline;src:url(fonts/headline.woff2) format("woff2");font-weight:200 700}
+*{box-sizing:border-box;margin:0}body{height:100dvh;display:flex;flex-direction:column;font:400 16px/1.5 Geist,Arial,sans-serif;color:#111;background:#f6f4ef}a{color:inherit}[hidden]{display:none!important}button,select{font:inherit;color:inherit}:focus-visible{outline:2px solid #060e2c;outline-offset:2px}
+header{display:flex;align-items:center;gap:10px 22px;flex-wrap:wrap;padding:10px 22px;background:#fff;border-bottom:1px solid #e6e8ef}header img{display:block;width:152px}nav{display:flex;flex-wrap:wrap;gap:4px}nav button{min-height:40px;padding:0 14px;border:0;border-radius:99px;background:none;font-size:15px;font-weight:500;cursor:pointer}nav button[aria-pressed=true]{background:#060e2c;color:#fff}.end{display:flex;align-items:center;gap:16px;margin-left:auto;font-size:14px}select{min-height:40px;max-width:210px;padding:0 10px;border:1px solid #d5d8e2;border-radius:10px;background:#fff}
+main{flex:1;min-height:0;position:relative}#stage{position:absolute;inset:0;overflow:hidden}#stage iframe{display:block;border:0;background:#fff;transform-origin:0 0}
+.phone{overflow:auto!important;display:grid;place-items:center;padding:20px}.phone iframe{border-radius:34px}.phone .shell{padding:10px;border-radius:44px;background:#060e2c;box-shadow:0 30px 60px -30px rgba(6,14,44,.5)}
+#home{height:100%;overflow:auto}.in{max-width:1120px;margin:0 auto;padding:clamp(32px,6vw,76px) 22px 60px}h1{max-width:760px;font:700 clamp(38px,5.4vw,68px)/1.03 Headline,Geist,sans-serif;letter-spacing:-.04em;text-wrap:balance}h1 span{color:#f26a21}.lead{max-width:620px;margin-top:18px;font-size:19px;color:#575c70;text-wrap:pretty}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:40px}.cards a{display:flex;flex-direction:column;gap:6px;min-height:176px;padding:24px;border-radius:20px;background:#fff;text-decoration:none}.cards a:first-child{background:#060e2c;color:#fff}.cards a:first-child p{color:#b9bac2}.cards b{font:600 23px/1.2 Headline,Geist,sans-serif;letter-spacing:-.025em}.cards p{color:#575c70;font-size:15px}.cards i{margin-top:auto;font-style:normal;font-weight:500;font-size:15px}.cards a:hover i{text-decoration:underline;text-underline-offset:4px}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px;margin-top:44px;padding-top:26px;border-top:1px solid #d9d5ca;font-size:15px;color:#575c70}.notes b{display:block;color:#111}
+@media(max-width:760px){header nav,header .end{display:none}.cards a{min-height:150px}}
+</style></head><body>
+<header><a href="#overview" aria-label="Overview"><img src="site/brand/logo/kukku-capital-colour.svg" alt="Kukku Capital"></a>
+<nav aria-label="Preview"><button data-v="overview">Overview</button><button data-v="desktop">Desktop site</button><button data-v="mobile">Mobile site</button><button data-v="book">Brand book</button><button data-v="system">Design system</button></nav>
+<div class="end"><label id="pick" hidden>Page <select></select></label><a id="open" href="site/" target="_blank" rel="noopener" hidden>Open full size</a></div></header>
+<main><div id="home"><div class="in"><h1>The Kukku Capital website <span>and brand.</span></h1><p class="lead">Everything is here to look at and try: the full website on a computer and on a phone, the brand book, and the design system behind them.</p>
+<div class="cards">
+<a data-go="desktop" href="site/"><b>The website</b><p>Every page, calculator and form, as it looks on a computer.</p><i>Open the website</i></a>
+<a data-go="mobile" href="site/"><b>On a phone</b><p>The same site at phone size. Scroll it and tap it.</p><i>Open the phone view</i></a>
+<a data-go="book" href="site/brand-book/"><b>Brand book</b><p>Positioning, messaging, voice, design, research and how to run the tools.</p><i>Read the brand book</i></a>
+<a data-go="system" href="site/design-system/"><b>Design system</b><p>Colours, components, drawings and stationery, ready to download.</p><i>Open the design system</i></a></div>
+<div class="notes"><div><b>This is a preview</b>Forms and messages do not send anything. The market figures are samples.</div><div><b>Yellow means waiting</b>Yellow text is a detail still to come from Kukku Capital. The photographs are samples too.</div><div><b>Take it with you</b><a href="site/brand/kukku-capital-brand-guidelines.pdf">Download the brand book as a PDF</a></div></div></div></div>
+<div id="stage" hidden></div></main>
+<script>
+const site="site/",$=s=>document.querySelector(s),stage=$("#stage"),pick=$("#pick"),sel=pick.querySelector("select");
+const pages=[["","Home"],["what-we-do/","What We Do"],["how-we-think/","How We Think"],["who-we-serve/","Who We Serve"],["team/","Team"],["research-and-tools/","Research and Tools"],["portfolio-review/","Portfolio review"],["portfolio-self-check/","Portfolio self-check"],["contact/","Contact"],["login/","Login"],["disclosures/","Disclosures"],["disclaimer/","Disclaimer"],["privacy/","Privacy"],["terms/","Terms"],["grievances/","Grievances"]];
+sel.innerHTML=pages.map(([p,n])=>`<option value="${p}">${n}</option>`).join("")+'<option value="other" hidden>Another page</option>';
+let view="",page="",frame;
+function size(){if(!frame||!stage.clientWidth)return;const w=stage.clientWidth,h=stage.clientHeight;
+ if(view==="mobile"){const k=Math.min(1,(h-60)/844);frame.style.cssText=`width:390px;height:844px;zoom:${k}`}
+ else{const k=view==="desktop"?Math.min(1,w/1440):Math.min(1,w/1200);frame.style.cssText=`width:${w/k}px;height:${h/k}px;transform:scale(${k})`}}
+function show(v){if(v===view)return;view=v;document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
+ const home=v==="overview",web=v==="desktop"||v==="mobile";$("#home").hidden=!home;stage.hidden=home;pick.hidden=!web;$("#open").hidden=home;stage.innerHTML="";frame=null;if(home)return;
+ stage.className=v==="mobile"?"phone":"";frame=document.createElement("iframe");frame.title={desktop:"The website on a computer",mobile:"The website on a phone",book:"The brand book",system:"The design system"}[v];
+ frame.src=site+(web?page:v==="book"?"brand-book/":"design-system/");const box=v==="mobile"?Object.assign(document.createElement("div"),{className:"shell"}):stage;if(box!==stage)stage.append(box);box.append(frame);size();sync()}
+function sync(){if(!frame)return;let at;try{at=frame.contentWindow.location}catch{return}if(!at.pathname.includes("/site/"))return;const p=at.pathname.split("/site/")[1];$("#open").href=at.href;if(view==="desktop"||view==="mobile"){page=p;sel.value=pages.some(x=>x[0]===p)?p:"other"}}
+setInterval(sync,500);sel.onchange=()=>{page=sel.value;frame.src=site+page};
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>location.hash=b.dataset.v);
+document.querySelectorAll("[data-go]").forEach(a=>a.onclick=e=>{if(innerWidth>760&&!e.metaKey&&!e.ctrlKey){e.preventDefault();location.hash=a.dataset.go}});
+const route=()=>{const v=location.hash.slice(1);show(["desktop","mobile","book","system"].includes(v)&&innerWidth>760?v:"overview")};
+addEventListener("hashchange",route);addEventListener("resize",size);route();
+</script></body></html>

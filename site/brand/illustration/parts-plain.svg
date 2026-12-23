@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" font-family="Geist, Helvetica, Arial, sans-serif" font-size="14">
+  <!-- 1 person -->
+  <g transform="translate(40 40)"><circle cx="50" cy="40" r="17" fill="#FFFFFF"/><polyline data-smooth="true" points="20,120 21,92 30,76 50,70 70,76 79,92 80,120" fill="none"/><text x="50" y="160" text-anchor="middle" fill="#111">person</text></g>
+  <!-- 2 family -->
+  <g transform="translate(190 40)"><circle cx="30" cy="44" r="14" fill="#FFFFFF"/><polyline data-smooth="true" points="8,120 9,86 15,74 30,70 45,74 51,86 52,120" fill="none"/><circle cx="92" cy="50" r="13" fill="#FFFFFF"/><polyline data-smooth="true" points="70,120 71,92 77,79 92,75 107,79 113,92 114,120" fill="none"/><circle cx="140" cy="78" r="10" fill="#FDE6D6"/><polyline data-smooth="true" points="125,120 126,105 130,97 140,94 150,97 154,105 155,120" fill="none"/><text x="82" y="160" text-anchor="middle" fill="#111">family</text></g>
+  <!-- 3 plan -->
+  <g transform="translate(400 40)"><rect x="4" y="4" width="92" height="118" fill="#EFEAE2" data-keep="true"/><rect x="0" y="0" width="92" height="118" fill="#FFFFFF"/><line x1="16" y1="26" x2="76" y2="26" stroke="#9A9FB0" stroke-width="1.3"/><line x1="16" y1="44" x2="68" y2="44" stroke="#9A9FB0" stroke-width="1.3"/><line x1="16" y1="62" x2="74" y2="62" stroke="#9A9FB0" stroke-width="1.3"/><polyline data-smooth="true" points="16,96 24,88 32,98 42,90 52,95" stroke="#EC691F"/><text x="46" y="160" text-anchor="middle" fill="#111">the plan</text></g>
+  <!-- 4 house -->
+  <g transform="translate(560 40)"><polygon points="0,52 50,8 100,52" fill="#FFFFFF"/><rect x="12" y="52" width="76" height="68" fill="#FFFFFF"/><rect x="40" y="82" width="22" height="38" fill="#FDE6D6" data-hatch="true"/><text x="50" y="160" text-anchor="middle" fill="#111">home</text></g>
+  <!-- 5 business -->
+  <g transform="translate(730 40)"><polygon points="0,120 0,58 34,40 34,58 68,40 68,58 102,40 102,120" fill="#FFFFFF"/><rect x="112" y="16" width="16" height="104" fill="#FFFFFF"/><rect x="38" y="84" width="26" height="36" fill="#FDE6D6" data-hatch="true"/><text x="64" y="160" text-anchor="middle" fill="#111">business</text></g>
+  <!-- 6 bars -->
+  <g transform="translate(40 270)"><line x1="0" y1="120" x2="140" y2="120"/><rect x="12" y="86" width="24" height="34" fill="#FFFFFF"/><rect x="48" y="60" width="24" height="60" fill="#FFFFFF"/><rect x="84" y="24" width="24" height="96" fill="#FDE6D6" data-hatch="true"/><text x="70" y="160" text-anchor="middle" fill="#111">amounts</text></g>
+  <!-- 7 arrow and link -->
+  <g transform="translate(240 270)"><line x1="0" y1="40" x2="110" y2="40"/><polyline points="98,30 111,40 98,50"/><line x1="0" y1="92" x2="112" y2="92" stroke="#9A9FB0" stroke-dasharray="4 6" stroke-width="1.4"/><text x="55" y="160" text-anchor="middle" fill="#111">leads to, linked to</text></g>
+  <!-- 8 time -->
+  <g transform="translate(410 270)"><circle cx="52" cy="62" r="50" fill="#FFFFFF"/><circle cx="52" cy="62" r="36" stroke="#9A9FB0" stroke-width="1.2"/><circle cx="52" cy="62" r="14" fill="#FDE6D6" data-hatch="true"/><text x="52" y="160" text-anchor="middle" fill="#111">growth over years</text></g>
+  <!-- 9 globe -->
+  <g transform="translate(560 270)"><circle cx="54" cy="62" r="50" fill="#FFFFFF"/><ellipse cx="54" cy="62" rx="22" ry="50"/><line x1="5" y1="62" x2="103" y2="62"/><line x1="12" y1="36" x2="96" y2="36"/><line x1="12" y1="88" x2="96" y2="88"/><circle cx="70" cy="40" r="4" fill="#F26A21" stroke="none" data-keep="true"/><text x="54" y="160" text-anchor="middle" fill="#111">abroad</text></g>
+  <!-- 10 label -->
+  <g transform="translate(720 270)"><rect x="0" y="16" width="86" height="30" rx="15" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" data-keep="true"/><text x="43" y="36" text-anchor="middle" fill="#111">goals</text><text x="0" y="92" fill="#C1440E" font-size="16">the one point to notice</text><text x="70" y="160" text-anchor="middle" fill="#111">labels, always in small letters</text></g>
+</svg>

@@ -1,0 +1,8 @@
+:HL["/kukku-capital-preview/site/_next/static/chunks/0lxroh5zfs2c3.css","style"]
+:HL["/kukku-capital-preview/site/_next/static/media/geist-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kukku-capital-preview/site/_next/static/media/stack_sans_headline-s.p.3am3si-m9n3u7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"the-family-meeting","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"research","h":64,"c":"$Q3"}]]
+1:[["children",{"s":"(site)","c":"$Q2"}]]
+0:{"b":"2lWEOpwMjEnxzQrnkkrLb","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

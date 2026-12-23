@@ -1,0 +1,58 @@
+3:"$Sreact.fragment"
+4:"/kukku-capital-preview/site/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/kukku-capital-preview/site/_next/static/chunks/3fxosndatgdop.js"
+c:"/kukku-capital-preview/site/_next/static/chunks/11l87hg7tw9ps.js"
+d:I[92922,["$4","$b","$c"],"Term"]
+2c:"ViewportBoundary"
+2d:I[97367,["$4"],"$2c"]
+2e:"MetadataBoundary"
+2f:I[97367,["$4"],"$2e"]
+30:"$Sreact.suspense"
+31:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","section",null,{"className":"section wrap","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://kukkucapital.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Disclaimer\",\"item\":\"https://kukkucapital.com/disclaimer\"}]}"}}],["$","div",null,{"className":"head","style":{"marginBottom":44},"children":[["$","h1",null,{"className":"h1","style":{"fontSize":"clamp(38px, 4.8vw, 72px)"},"children":"What this website is, and is not."}],["$","p",null,{"className":"lead","children":"We have tried to make this site useful. Here is where its usefulness ends."}]]}],["$","div",null,{"className":"prose legal","children":[["$","p","0",{"children":[["$","$3","0",{"children":["Last updated: 25 November 2026. "]}],["$","span","1",{"className":"pending","title":"To be filled in or confirmed","children":["$","$3","0",{"children":["[Draft for review by KCPL’s compliance officer and legal counsel before launch]"]}]}]]}],["$","$3","1",{"children":["\n"]}],["$","h2","2",{"children":["$","$3","0",{"children":"Information, not advice"}]}],["$","$3","3",{"children":["\n"]}],["$","p","4",{"children":["$","$3","0",{"children":["Everything here is general information and education. It does not take your circumstances into account. It is not investment, tax, legal or accounting advice, and it is not a recommendation to buy, sell or hold anything. Please speak to us, and to your own tax and legal advisers, before acting."]}]}],["$","$3","5",{"children":["\n"]}],["$","h2","6",{"children":["$","$3","0",{"children":"Not an offer"}]}],["$","$3","7",{"children":["\n"]}],["$","p","8",{"children":["$","$3","0",{"children":["Nothing on this site is an offer, invitation or solicitation to invest in any scheme, strategy, fund or security. ",["$","$Ld","1",{"title":"Mutual fund","meaning":"Many investors pool their money and a professional manager invests it across shares, bonds or both, under SEBI's rules.","children":"Mutual fund"}]," investments are made only on the basis of the scheme’s own documents. ",["$","$Ld","3",{"title":"Portfolio Management Services (PMS)","meaning":"A SEBI-registered Portfolio Manager runs a portfolio of securities held in your own name. Minimum ₹50 lakh. Accredited investors are exempt.","children":"PMS"}]," is offered only under an agreement with a SEBI-registered Portfolio Manager. Units of ",["$","$Ld","5",{"title":"Alternative Investment Fund (AIF)","meaning":"A privately pooled fund for eligible investors, often in unlisted companies, credit or real estate. Minimum usually ₹1 crore, except for accredited investors. Many lock money in for years.","children":"AIFs"}]," are offered only by private placement to eligible investors, through the fund’s placement memorandum."]}]}],["$","$3","9",{"children":["\n"]}],["$","h2","10",{"children":["$","$3","0",{"children":"No assured returns"}]}],["$","$3","11",{"children":["\n"]}],["$","p","12",{"children":[["$","$3","0",{"children":["We do not promise, guarantee or indicate any return. "]}],["$","strong","1",{"children":["$","$3","0",{"children":["Mutual Fund investments are subject to market risks, read all scheme related documents carefully."]}]}],["$","$3","2",{"children":[" Past performance may or may not be sustained in future and is not a guarantee of any future returns. The value of investments can fall as well as rise and you may get back less than you put in."]}]]}],["$","$3","13",{"children":["\n"]}],"$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]]}],null,"$L2a"]}],"p":"$@2b","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"legal","t":"d","k":"disclaimer","s":["api","brand-book","contact","design-system","how-we-think","login","portfolio-review","portfolio-self-check","research","research-and-tools","team","what-we-do","who-we-serve"]},"h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":262144,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Disclaimer | Kukku Capital"}],["$","meta","1",{"name":"description","content":"What this website is for, and where its usefulness ends. General information and education, not investment, tax or legal advice."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://kukkucapital.com/disclaimer/"}],["$","meta","4",{"name":"format-detection","content":"telephone=no"}],["$","meta","5",{"property":"og:title","content":"Disclaimer | Kukku Capital"}],["$","meta","6",{"property":"og:description","content":"What this website is for, and where its usefulness ends. General information and education, not investment, tax or legal advice."}],["$","meta","7",{"property":"og:url","content":"https://kukkucapital.com/disclaimer/"}],["$","meta","8",{"property":"og:site_name","content":"Kukku Capital"}],["$","meta","9",{"property":"og:locale","content":"en_IN"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Disclaimer | Kukku Capital"}],["$","meta","13",{"name":"twitter:description","content":"What this website is for, and where its usefulness ends. General information and education, not investment, tax or legal advice."}],["$","link","14",{"rel":"icon","href":"/kukku-capital-preview/site/icon.svg?icon.114y53jmg86_o.svg","sizes":"any","type":"image/svg+xml"}],["$","link","15",{"rel":"apple-touch-icon","href":"/kukku-capital-preview/site/apple-icon.png?apple-icon.3n_biyt6-4xaf.png","sizes":"180x180","type":"image/png"}],["$","$L31","16",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@32","v":null,"s":"$9"}},"u":"$@33","b":"2lWEOpwMjEnxzQrnkkrLb"}
+34:I[22016,["$4","$b","$c"],""]
+35:I[97367,["$4"],"OutletBoundary"]
+e:["$","h2","14",{"children":["$","$3","0",{"children":"Our role"}]}]
+f:["$","$3","15",{"children":["\n"]}]
+10:["$","p","16",{"children":[["$","$3","0",{"children":["Kukku Capital Pvt. Ltd. is an AMFI-registered Mutual Fund and ",["$","$Ld","1",{"title":"Specialised Investment Fund (SIF)","meaning":"A product from a mutual fund house that can use riskier strategies, such as limited bets on falling prices. Minimum ₹10 lakh across one fund house's SIF strategies. Accredited investors are exempt.","children":"SIF"}]," Distributor (",["$","$Ld","3",{"title":"AMFI Registration Number (ARN)","meaning":"The number that identifies a registered mutual fund distributor. You can check it on the AMFI website.","children":"ARN"}],": "]}],["$","span","1",{"className":"pending","title":"To be filled in or confirmed","children":["$","$3","0",{"children":["8596"]}]}],["$","$3","2",{"children":[") and a distributor of other financial products. We are not a SEBI-registered Investment Adviser or Research Analyst. We are paid commission by product providers. See our "]}],["$","$L34","3",{"href":"/disclosures","children":["$","$3","0",{"children":"disclosures"}]}],["$","$3","4",{"children":["."]}]]}]
+11:["$","$3","17",{"children":["\n"]}]
+12:["$","h2","18",{"children":["$","$3","0",{"children":"Notes, sketches and calculators"}]}]
+13:["$","$3","19",{"children":["\n"]}]
+14:["$","p","20",{"children":["$","$3","0",{"children":["Our notes are written to explain how we think. They do not name or recommend schemes or securities and they are not forecasts. Sketches and calculators are illustrations built on stated assumptions. Real results will differ."]}]}]
+15:["$","$3","21",{"children":["\n"]}]
+16:["$","h2","22",{"children":["$","$3","0",{"children":"Awards and press"}]}]
+17:["$","$3","23",{"children":["\n"]}]
+18:["$","p","24",{"children":["$","$3","0",{"children":["Awards and media mentions are stated as facts about the firm’s history. They say nothing about how any investment will perform. Links to publishers lead to sites we do not control."]}]}]
+19:["$","$3","25",{"children":["\n"]}]
+1a:["$","h2","26",{"children":["$","$3","0",{"children":"Where you live"}]}]
+1b:["$","$3","27",{"children":["\n"]}]
+1c:["$","p","28",{"children":["$","$3","0",{"children":["This site is intended for people resident in India. It is not directed at anyone in a place where its publication or use would be against local law. If you live outside India, including in the United States or Canada, some products may not be open to you, and rules such as FATCA and CRS will apply. Please tell us where you are resident before we go further."]}]}]
+1d:["$","$3","29",{"children":["\n"]}]
+1e:["$","h2","30",{"children":["$","$3","0",{"children":"Tax"}]}]
+1f:["$","$3","31",{"children":["\n"]}]
+20:["$","p","32",{"children":["$","$3","0",{"children":["Anything said about tax reflects our general understanding of Indian law on the date of writing. Tax law changes and depends on your own position. Please confirm with a tax professional."]}]}]
+21:["$","$3","33",{"children":["\n"]}]
+22:["$","h2","34",{"children":["$","$3","0",{"children":"Accuracy"}]}]
+23:["$","$3","35",{"children":["\n"]}]
+24:["$","p","36",{"children":["$","$3","0",{"children":["We take care over what we publish, and we correct mistakes when we find them. We do not warrant that the site is complete, current or free of error, and to the extent the law allows we accept no liability for loss arising from reliance on it."]}]}]
+25:["$","$3","37",{"children":["\n"]}]
+26:["$","h2","38",{"children":["$","$3","0",{"children":"No client relationship"}]}]
+27:["$","$3","39",{"children":["\n"]}]
+28:["$","p","40",{"children":["$","$3","0",{"children":["Reading this site, taking the self-check or sending us a message does not make you our client. That begins only once you have completed ",["$","$Ld","1",{"title":"Know Your Customer (KYC)","meaning":"The identity and address check the law requires before you can invest.","children":"KYC"}]," and the necessary paperwork with us."]}]}]
+29:["$","$3","41",{"children":["\n"]}]
+2a:["$","$L35",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
+33:true
+9:300
+36:null
+9:C
+7:"$undefined"
+32:"$undefined"
+2b:"$undefined"
